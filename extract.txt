@@ -1,0 +1,3 @@
+# Instructions for running the script
+1. Ensure Python 3.x and requests are installed.
+2. Run the extraction script to fetch the active chart data, calculate whole-dollar integers for each date, and automatically push to GitHub and submit.
