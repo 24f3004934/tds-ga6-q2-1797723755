@@ -1,1 +1,3 @@
-# tds-ga6-q2-1797723755
+# IITM TDS GA6 Question 2: The chart without a CSV
+
+Automated agent solution for submitting extracted values and chart reports.
